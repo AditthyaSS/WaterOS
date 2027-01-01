@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root { --background: #07111d; --foreground: #dce8f2; }
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-aqua-300: #8ff3ed;
+  --color-aqua-400: #62e9e2;
+  --color-aqua-500: #42d4d2;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+* { box-sizing: border-box; }
+html { background: #07111d; }
+body { margin: 0; background: #07111d; color: var(--foreground); font-family: Arial, Helvetica, sans-serif; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+.surface { border: 1px solid rgba(255,255,255,.075); border-radius: 14px; background: linear-gradient(145deg, rgba(18,32,48,.92), rgba(12,24,38,.92)); box-shadow: 0 16px 40px rgba(0,0,0,.08); }
+.brand-mark { display: flex; height: 35px; width: 35px; align-items: center; justify-content: center; border-radius: 10px; color: #07111d; background: linear-gradient(135deg, #9ff8f1, #43d7d3); box-shadow: 0 0 24px rgba(78,228,223,.2); }
+.avatar { display: flex; height: 30px; width: 30px; align-items: center; justify-content: center; border-radius: 9px; background: linear-gradient(135deg, #203d57, #155c6b); color: #a8f6f0; font-size: 10px; font-weight: 700; }
+.nav-item { display: flex; width: 100%; align-items: center; gap: 12px; border-radius: 9px; padding: 10px 12px; color: #77889a; font-size: 13px; text-align: left; transition: .18s ease; }
+.nav-item:hover { color: #dce8f2; background: rgba(255,255,255,.04); }
+.nav-item-active { color: #9af3ee; background: linear-gradient(90deg, rgba(78,228,223,.13), rgba(78,228,223,.04)); box-shadow: inset 2px 0 #62e9e2; }
+.data-table { width: 100%; border-collapse: collapse; min-width: 780px; }
+.data-table th { padding: 14px 20px; color: #62758a; font-size: 10px; font-weight: 600; text-align: left; text-transform: uppercase; letter-spacing: .12em; }
+.data-table td { border-top: 1px solid rgba(255,255,255,.055); padding: 15px 20px; vertical-align: middle; }
+.data-table tbody tr { transition: background .15s ease; }
+.data-table tbody tr:hover { background: rgba(255,255,255,.018); }
+.tank-mini { position: relative; display: flex; height: 34px; width: 22px; align-items: end; overflow: hidden; border: 1px solid rgba(98,233,226,.25); border-radius: 5px; background: rgba(78,228,223,.05); }
+.tank-mini div { width: 100%; background: linear-gradient(180deg, #75ebe6, #309ca8); }
+::selection { background: rgba(78,228,223,.25); color: white; }
